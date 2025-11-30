@@ -1,0 +1,18 @@
+:root {
+    background: rgb(35, 35, 35);
+    color: rgb(239, 239, 239);
+}
+
+#root {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Pages */
+.page {
+    height: 100%;
+    width: 100%;
+    padding-top: 2em;
+    max-width: 1000px;
+    margin: auto;
+}
